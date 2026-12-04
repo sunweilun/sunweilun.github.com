@@ -1,0 +1,4 @@
+[
+  { "id": "rendering", "title": "Rendering", "description": "Experiments in light transport, materials, and participating media.", "posts": ["posts/rendering.html"] },
+  { "id": "tekshot", "title": "Tekshot", "description": "My Unity soccer game, currently in development.", "posts": ["posts/tekshot-gameplay.html", "posts/tekshot-details.html"] }
+]
