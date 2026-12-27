@@ -18,7 +18,8 @@
       <aside class="column-left"><h2>MENU</h2><nav class="menu" aria-label="Main navigation"><a href="index.html">Home</a><a href="cool_stuff.html" aria-current="page">Cool Stuff</a></nav></aside>
       <main class="column-right" id="main">
 <h2>Cool Stuff</h2><p class="page-intro">Projects, experiments, and things I make for fun.</p><nav class="project-tabs" aria-label="Projects"><a href="#rendering">Rendering</a>
-<a href="#tekshot">Tekshot</a></nav><section class="project-panel" id="rendering"><h3>Rendering</h3><p class="project-description">Experiments in light transport, materials, and participating media.</p><article class="post">
+<a href="#tekshot">Tekshot</a>
+<a href="#dart-blaster">Dart Blaster</a></nav><section class="project-panel" id="rendering"><h3>Rendering</h3><p class="project-description">Experiments in light transport, materials, and participating media.</p><article class="post">
 <h4>Rendered images</h4>
 <p class="post-meta">Earlier rendering experiments</p>
 <div class="gallery-grid" id="rendered_images">
@@ -157,6 +158,25 @@
     <figcaption>Turf and shoe contact</figcaption>
   </figure>
   </div>
+</article>
+</section>
+<section class="project-panel" id="dart-blaster"><h3>Dart Blaster</h3><p class="project-description">A spring-powered, semi-automatic foam dart blaster that I designed for 3D printing.</p><article class="post" aria-labelledby="blaster-title">
+  <div class="gameplay-heading">
+    <h4 id="blaster-title">Build it, load it, fire it</h4>
+    <time datetime="2026-12-26">December 26, 2026</time>
+  </div>
+  <iframe class="blaster-view" src="dart-blaster/index.html" title="Interactive 3D view of the foam dart blaster" loading="lazy"></iframe>
+  <p>This animation is a placeholder. Recordings of the real blaster are coming later.</p>
+  <p class="archive-link"><a href="dart-blaster/index.html">Open the 3D view on its own page</a></p>
+</article>
+<article class="post">
+  <h4>How it works</h4>
+  <p>The trigger does two jobs: it fires, and it gets the next shot ready. A string runs from the Track, round a small wheel on the trigger, to a sliding catch. The wheel works as a pulley, so the catch moves twice as far as your finger.</p>
+  <p>On the way back, a hook on the catch pulls the firing pin and stretches the main spring. At the end of the pull the hook tips and lets go, and the pin shoots forward into the dart. When you release the trigger, a rubber band pulls the catch forward and stands the hook up again.</p>
+</article>
+<article class="post">
+  <h4>Printing</h4>
+  <p>Everything is PLA. The nine main parts fit on one small plate and take about an hour and a half, without supports. The handle and magazine print separately.</p>
 </article>
 </section>
       </main>

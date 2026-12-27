@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive 3D view of a 3D-printed foam dart blaster: build it step by step, load it and fire it.">
+  <meta name="theme-color" content="#ffd23f">
+  <title>Foam dart blaster in 3D — Weilun Sun</title>
+  <link rel="icon" href="../images/bulb.png" type="image/png">
+  <link rel="stylesheet" href="viewer.css">
+  <script>if (window.self !== window.top) document.documentElement.classList.add('framed');</script>
+</head>
+<body>
+<header><h1>Foam dart blaster</h1><a href="../cool_stuff.html#dart-blaster">Back to Cool Stuff</a></header>
+<div id="stage"><canvas id="view" aria-label="Animated 3D view of the blaster being built, loaded and fired"></canvas><svg id="leads" aria-hidden="true"></svg><div id="labels" aria-hidden="true"></div><div id="cap" aria-live="off"><b></b><span></span></div><div id="wait">Loading the 3D parts…</div></div>
+<noscript><p>The 3D view needs JavaScript.</p></noscript>
+<main>
+<p class="hint">Drag to turn. Scroll or pinch to zoom. Right-drag or Shift-drag to move.</p>
+<div class="row"><button id="play">Pause</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Position in this step">
+<select id="speed" aria-label="Speed"><option value=".4">Slow</option><option value="1" selected>Normal</option><option value="2">Fast</option></select><button id="move" aria-pressed="false">Move view</button><button id="cut">Cutaway</button><button id="reset">Reset view</button></div>
+<ol id="steps" aria-label="Steps"></ol>
+</main>
+<script src="three.min.js"></script><script src="kinematics.js"></script><script src="kin3.js"></script><script src="meshes.js"></script>
+<script src="app.js"></script>
+<script>
+// Inside Cool Stuff, make the frame exactly as tall as the viewer.
+if (window.frameElement) new ResizeObserver(() => { const h = Math.ceil(document.body.getBoundingClientRect().height); if (h) window.frameElement.style.height = h + 'px'; }).observe(document.body);
+</script>
+</body>
+</html>
